@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+target/
+node_modules/
+dist/
+bin/.ara1931-bin
