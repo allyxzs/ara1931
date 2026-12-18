@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 414" font-family="sans-serif">
+<rect width="760" height="414" fill="#0b1220"/>
+<text x="32" y="44" fill="#eef4fb" font-size="24" font-weight="bold">ARA 1931 · grams per ingredient</text>
+<text x="32" y="92" fill="#c8d6e4" font-size="16">cream</text>
+<rect x="300" y="72" width="129.1" height="26" rx="13" fill="#38bdf8"/>
+<text x="441.1" y="92" fill="#eef4fb" font-size="16" font-weight="bold">180 g</text>
+<text x="32" y="146" fill="#c8d6e4" font-size="16">milk</text>
+<rect x="300" y="126" width="380.0" height="26" rx="13" fill="#a78bfa"/>
+<text x="692.0" y="146" fill="#eef4fb" font-size="16" font-weight="bold">530 g</text>
+<text x="32" y="200" fill="#c8d6e4" font-size="16">sugar</text>
+<rect x="300" y="180" width="121.9" height="26" rx="13" fill="#f9a8d4"/>
+<text x="433.9" y="200" fill="#eef4fb" font-size="16" font-weight="bold">170 g</text>
+<text x="32" y="254" fill="#c8d6e4" font-size="16">egg yolk</text>
+<rect x="300" y="234" width="43.0" height="26" rx="13" fill="#fbbf24"/>
+<text x="355.0" y="254" fill="#eef4fb" font-size="16" font-weight="bold">60 g</text>
+<text x="32" y="308" fill="#c8d6e4" font-size="16">skim milk powder</text>
+<rect x="300" y="288" width="28.7" height="26" rx="13" fill="#4ade80"/>
+<text x="340.7" y="308" fill="#eef4fb" font-size="16" font-weight="bold">40 g</text>
+<text x="32" y="362" fill="#c8d6e4" font-size="16">stabilizer</text>
+<rect x="300" y="342" width="2.2" height="26" rx="13" fill="#fb923c"/>
+<text x="314.2" y="362" fill="#eef4fb" font-size="16" font-weight="bold">3 g</text>
+</svg>
