@@ -5,7 +5,6 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-rust@v1
       - name: Tests, demo and chart
         run: |
           chmod +x bin/ara1931
